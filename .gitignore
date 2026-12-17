@@ -1,0 +1,10 @@
+# Binary hasil build
+*.exe
+gosec
+
+# File output hasil scan
+hasil.json
+report.json
+report.html
+report.md
+LAPORAN.md

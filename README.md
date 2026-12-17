@@ -19,7 +19,7 @@ _Dikembangkan untuk Divisi Cyber Security — Google Developer Groups on Campus 
 ## Preview
 
 <p align="center">
-  <img src="assets/preview.png" alt="GoSec v1.0 Interactive Mode" width="680"/>
+  <img src="assets/preview.png.png" alt="GoSec v1.0 Interactive Mode" width="680"/>
 </p>
 
 > _Simpan screenshot terminal GoSec di folder `assets/preview.png` agar tampilan di atas langsung muncul di GitHub._
